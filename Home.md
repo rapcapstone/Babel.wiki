@@ -1,4 +1,4 @@
-``# The Tower of Babel
+#The Tower of Babel
 
 **Proposal:**
 
@@ -7,14 +7,7 @@ We will be creating a story based horror game called, The Tower of Babel. The ga
 This game will be played in first/third person perspective, as you will be playing in control of the father. We plan to use unity to make this game. We expect to run into some difficulty with getting unique models, and the level design. As a solution we will try to make them ourselves using Blender, or possible even buying them. But we want to make them ourselves.
 
 **Features:**
-
-1. Keys and doors
-
-2. Lights and fuel
-
-3. AI and death
-
-4. closets and hiding
+Player will have to progress through the level by juggling the opening of doors, finding clues, finding fuel for his crude oil lamp, all while trying to avoid an untimely death at the hands of the towers monsters.
 
 **1. Introduction**
 
