@@ -27,3 +27,5 @@ We learned to prioritize on the essential tasks and simplify the user interface 
 **4. Conclusion/Discussion**
 
 The greatest limitation/obstacle in building this game is the limited availability of free assets and 3D models relevant to our game's time period. Because we were unable to obtain certain models, we had to modify our initial story plot and level flow. For example, rather than starting outside we decided to start our level inside the tower because we couldn't find a suitable tower to fit the environment.
+
+To complete our product, we would need to add a game over screen, fix the current issue with ghoul's inability to chase, and create a method to clear/win the game. Our game could be extended by adding additional levels or increasing the level size.
