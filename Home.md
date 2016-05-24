@@ -20,6 +20,8 @@ We are going to use Unity game engine to build our 3D game. We chose to use Unit
 
 For our project, we decided to build the in-game functions in a test level and on our actual level we designed the game level and environment. We decided to build the game functions separately from the level design so that each of us could work on separate aspects of the game simultaneously. We would eventually merge the changes and integrate the game functions into the main level.
 
+In making this game we used java script and C sharp for our scripts and we downloaded most of our assets from Unity's Asset Store.
+
 We learned to prioritize on the essential tasks and simplify the user interface so that our game could be intuitive. In working with Unity, we learned that if two objects occupy the same position it will cause the objects to flicker-- which occurs with the walls-- creating a spooked/abnormal effect.
 
 **4. Conclusion/Discussion**
