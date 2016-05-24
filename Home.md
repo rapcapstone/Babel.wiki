@@ -18,4 +18,10 @@ We are going to use Unity game engine to build our 3D game. We chose to use Unit
 
 **3. Implementation/Results**
 
+For our project, we decided to build the in-game functions in a test level and on our actual level we designed the game level and environment. We decided to build the game functions separately from the level design so that each of us could work on separate aspects of the game simultaneously. We would eventually merge the changes and integrate the game functions into the main level.
+
+We learned to prioritize on the essential tasks and simplify the user interface so that our game could be intuitive. In working with Unity, we learned that if two objects occupy the same position it will cause the objects to flicker-- which occurs with the walls-- creating a spooked/abnormal effect.
+
 **4. Conclusion/Discussion**
+
+The greatest limitation/obstacle in building this game is the limited availability of free assets and 3D models relevant to our game's time period. Because we were unable to obtain certain models, we had to modify our initial story plot and level flow. For example, rather than starting outside we decided to start our level inside the tower because we couldn't find a suitable tower to fit the environment.
